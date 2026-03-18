@@ -1,51 +1,94 @@
 <!DOCTYPE html>
-<html lang="en">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>Carbon cost of computing on ARCHER2 — Frost research group</title>
-  <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <nav>
-      <ul>
-        <li><a href="../index.html"><img src="../img/FrostGroupLogo.png" alt="Frost" width="300"></a></li>
-        <li><a href="../index.html">About</a></li>
-        <li><a href="../group.html">Group</a></li>
-        <li><a href="../publications.html">Publications</a></li>
-        <li><a href="../contact.html">Contact</a></li>
-        <li><a href="../teaching.html">Teaching</a></li>
-        <li><a href="index.html">Blog</a></li>
-      </ul>
-    </nav>
-  </header>
+<header>
+  <nav>
+    <ul>
+      <li><a href="index.html"><img src="img/FrostGroupLogo.png" alt="Frost" width="300"></a></li>
+      <li><a href="index.html">About</a></li>
+      <li><a href="group.html">Group</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="blog/index.html">Blog</a></li>
+    </ul>
+  </nav>
+</header>
 
-  <main>
-    <article>
-      <h1>Carbon cost of computing on ARCHER2</h1>
-      <p><small>May 27, 2022</small></p>
+<header id="title-block-header">
+<h1 class="title">Carbon cost of computing on ARCHER2 — Frost research
+group</h1>
+</header>
+<main>
+<h1 id="carbon-cost-of-computing-on-archer2">Carbon cost of computing on
+ARCHER2</h1>
+<p><span class="small">May 27, 2022</span></p>
+<p>With the new <a href="https://www.archer2.ac.uk/" target="_blank"
+rel="noopener">ARCHER2</a> national high performance computing facility
+in the UK, I thought it was time to update my old <a
+href="https://jarvist.github.io/post/2017-06-18-carbon-cost-of-high-performance-computing/"
+target="_blank" rel="noopener">estimate of carbon cost</a>.</p>
+<p>ARCHER2 doesn't seem to state it's power consumption anywhere, but a
+smaller <a href="https://www.top500.org/system/179900/" target="_blank"
+rel="noopener">128'000 core CRAY EX based on the same architecture is
+listed on the Top500 as 637.95 kW</a>. This makes ARCHER2 about 3.7 MW
+for its 750'080 cores. Perhaps this is why the power consumption isn't
+noted anywhere anywhere — that is a pretty power hungry beast! Though
+this is quite a modest 5 W per EPYC core, or 640 W per compute node.
+Both these figures seem sensible.</p>
+<p>(ARCHER was 1.2 MW by comparison, and I calculated each 24-core Intel
+compute nodes used 250 W.)</p>
+<p>The new ComputeUnit (CU) metric for job costing is simply a node
+hour. So one CU is 0.64 kWh of electricity, or enough to make 25 cups
+(250 ml) of Tea.</p>
+<p>Our 6 month time allocation as a relatively junior computational
+group (via the MCC consortium) was 5000 CU, which consumed 3.2 MWh of
+electricity. (Another way to think of our allocation is that it's almost
+exactly 1 node for the full 6 months, a 1/5860 share of the whole
+machine!) The UK carbon intensity has been falling (thanks to all those
+new renewables), but is still around 0.233 kg of CO2e per kWh of
+electricity. So our compute time was responsible for about 750 kg of
+CO2e emissions, roughly equivalent to a round trip flight to Boston to
+present the data at the Fall MRS conference.</p>
+<p>I need to patch the <em>checkScript</em> command with the extra 1 CU
+= 0.15 kg CO2e metric!</p>
+<p>Any improved estimates or corrections gratefully received; this blog
+post is very much back of the envelope.</p>
+<p>Jarvist Moore Frost</p>
+</main>
+<footer>
 
-      <p>With the new <a href="https://www.archer2.ac.uk/" target="_blank" rel="noopener">ARCHER2</a> national high performance computing facility in the UK, I thought it was time to update my old <a href="https://jarvist.github.io/post/2017-06-18-carbon-cost-of-high-performance-computing/" target="_blank" rel="noopener">estimate of carbon cost</a>.</p>
+<center><a href="wwdd.html"><|WWDD|></a></center>
 
-      <p>ARCHER2 doesn't seem to state it's power consumption anywhere, but a smaller <a href="https://www.top500.org/system/179900/" target="_blank" rel="noopener">128'000 core CRAY EX based on the same architecture is listed on the Top500 as 637.95 kW</a>. This makes ARCHER2 about 3.7 MW for its 750'080 cores. Perhaps this is why the power consumption isn't noted anywhere anywhere — that is a pretty power hungry beast! Though this is quite a modest 5 W per EPYC core, or 640 W per compute node. Both these figures seem sensible.</p>
+<p>&copy; 2018--2026 Jarvist Moore Frost.  <a href="https://scholar.google.com/citations?user=qNlfsFEAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
+</footer>
 
-      <p>(ARCHER was 1.2 MW by comparison, and I calculated each 24-core Intel compute nodes used 250 W.)</p>
-
-      <p>The new ComputeUnit (CU) metric for job costing is simply a node hour. So one CU is 0.64 kWh of electricity, or enough to make 25 cups (250 ml) of Tea.</p>
-
-      <p>Our 6 month time allocation as a relatively junior computational group (via the MCC consortium) was 5000 CU, which consumed 3.2 MWh of electricity. (Another way to think of our allocation is that it's almost exactly 1 node for the full 6 months, a 1/5860 share of the whole machine!) The UK carbon intensity has been falling (thanks to all those new renewables), but is still around 0.233 kg of CO2e per kWh of electricity. So our compute time was responsible for about 750 kg of CO2e emissions, roughly equivalent to a round trip flight to Boston to present the data at the Fall MRS conference.</p>
-
-      <p>I need to patch the <em>checkScript</em> command with the extra 1 CU = 0.15 kg CO2e metric!</p>
-
-      <p>Any improved estimates or corrections gratefully received; this blog post is very much back of the envelope.</p>
-
-      <p>Jarvist Moore Frost</p>
-    </article>
-  </main>
-
-  <footer>
-    <p>&copy; Jarvist Moore Frost. <a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages</a>.</p>
-  </footer>
 </body>
 </html>
