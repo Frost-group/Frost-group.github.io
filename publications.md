@@ -4,43 +4,49 @@ title: "Publications — Frost research group"
 
 ## 2026
 
-- 90, "Correcting hybrid density functionals to model Y6 and other non-fullerene acceptors", arXiv (arXiv:2603.05379) (2026), [arXiv:2603.05379](https://arxiv.org/abs/2603.05379).
-- 89, "Evidence for Photoinduced Polaron Generation in a High Persistence Length Low Bandgap Conjugated Polymer in Solution", The Journal of Physical Chemistry B (2026), [doi:10.1021/acs.jpcb.5c07501](https://doi.org/10.1021/acs.jpcb.5c07501).
+- 90, "Quantum dynamic simulation of triplet formation in an effective model of
+  Y6 (BTP-4F)", arXiv (arXiv:2606.12221), (2026),
+  [arXiv:2606.12221](https://arxiv.org/abs/2606.12221).
+- 89, "Six Open Questions in Machine-Learned Interatomic Potential Foundation
+  Models", arXiv (arXiv:2606.07327) (2026),
+  [arXiv:2606.07327](https://arxiv.org/abs/2606.07327).
+- 88, "Matching Terahertz and Hall Mobilities as a Hallmark of Intrinsic Charge
+  Transport in Metal-Halide Perovskites", arXiv (arXiv:2606.06623) (2026),
+  [arXiv:2606.06623](https://arxiv.org/abs/2606.06623).
+- 87, "Correcting hybrid density functionals to model Y6 and other non-fullerene acceptors", arXiv (arXiv:2603.05379) (2026), [arXiv:2603.05379](https://arxiv.org/abs/2603.05379).
+- 86, "Evidence for Photoinduced Polaron Generation in a High Persistence Length Low Bandgap Conjugated Polymer in Solution", The Journal of Physical Chemistry B (2026), [doi:10.1021/acs.jpcb.5c07501](https://doi.org/10.1021/acs.jpcb.5c07501).
 
 ## 2025
 
 - P3, "Machine learning based methods of analysing drug-like molecules", US Patent App. 19/037,738 (2025).
 - P2, "Computer implemented method and system for small molecule drug discovery", US Patent 12,283,350 (2025).
-- 88, "Machine learning intermolecular transfer integrals with compact atomic cluster representations", arXiv (arXiv:2511.06551) (2025), [arXiv:2511.06551](https://arxiv.org/abs/2511.06551).
-- 87, "Cross-disciplinary perspectives on the potential for artificial intelligence across chemistry", Chemical Society Reviews 54 (11), 5433-5469 (2025), [doi:10.1039/d5cs00146c](https://doi.org/10.1039/d5cs00146c).
+- 85, "Machine learning intermolecular transfer integrals with compact atomic cluster representations", arXiv (arXiv:2511.06551) (2025), [arXiv:2511.06551](https://arxiv.org/abs/2511.06551).
+- 84, "Cross-disciplinary perspectives on the potential for artificial intelligence across chemistry", Chemical Society Reviews 54 (11), 5433-5469 (2025), [doi:10.1039/d5cs00146c](https://doi.org/10.1039/d5cs00146c).
 
 ## 2024
 
-- 86, "Synthesis of model heterojunction interfaces reveals molecular-configuration-dependent photoinduced charge transfer", Nature Chemistry 16 (9), 1453-1461 (2024), [doi:10.1038/s41557-024-01578-x](https://doi.org/10.1038/s41557-024-01578-x).
-- 85, "Suppression of Dexter transfer by covalent encapsulation for efficient matrix-free narrowband deep blue hyperfluorescent OLEDs", Nature materials 23 (4), 519-526 (2024), [doi:10.1038/s41563-024-01812-4](https://doi.org/10.1038/s41563-024-01812-4).
-- 84, "Roadmap on established and emerging photovoltaics for sustainable energy conversion", Journal of Physics: Energy 6 (4), 041501 (2024), [doi:10.1088/2515-7655/ad7404](https://doi.org/10.1088/2515-7655/ad7404).
-- 83, "Perpendicular crossing chains enable high mobility in a noncrystalline conjugated polymer", Proceedings of the National Academy of Sciences 121 (37), e2403879121 (2024), [doi:10.1073/pnas.2403879121](https://doi.org/10.1073/pnas.2403879121).
-- 82, "Anisotropic electron–phonon interactions in 2D lead-halide perovskites", Nano letters 24 (28), 8642-8649 (2024), [doi:10.1021/acs.nanolett.4c01905](https://doi.org/10.1021/acs.nanolett.4c01905).
-- 81, "Anharmonic phonons with Gaussian processes", arXiv (arXiv:2405.05113) (2024), [arXiv:2405.05113](https://arxiv.org/abs/2405.05113).
+- 83, "Synthesis of model heterojunction interfaces reveals molecular-configuration-dependent photoinduced charge transfer", Nature Chemistry 16 (9), 1453-1461 (2024), [doi:10.1038/s41557-024-01578-x](https://doi.org/10.1038/s41557-024-01578-x).
+- 82, "Suppression of Dexter transfer by covalent encapsulation for efficient matrix-free narrowband deep blue hyperfluorescent OLEDs", Nature materials 23 (4), 519-526 (2024), [doi:10.1038/s41563-024-01812-4](https://doi.org/10.1038/s41563-024-01812-4).
+- 81, "Roadmap on established and emerging photovoltaics for sustainable energy conversion", Journal of Physics: Energy 6 (4), 041501 (2024), [doi:10.1088/2515-7655/ad7404](https://doi.org/10.1088/2515-7655/ad7404).
+- 80, "Perpendicular crossing chains enable high mobility in a noncrystalline conjugated polymer", Proceedings of the National Academy of Sciences 121 (37), e2403879121 (2024), [doi:10.1073/pnas.2403879121](https://doi.org/10.1073/pnas.2403879121).
+- 79, "Anisotropic electron–phonon interactions in 2D lead-halide perovskites", Nano letters 24 (28), 8642-8649 (2024), [doi:10.1021/acs.nanolett.4c01905](https://doi.org/10.1021/acs.nanolett.4c01905).
+- 78, "Anharmonic phonons with Gaussian processes", arXiv (arXiv:2405.05113) (2024), [arXiv:2405.05113](https://arxiv.org/abs/2405.05113).
 
 ## 2023
 
 - P1, "Computer implemented method and system for small molecule drug discovery", US Patent App. 18/023,595 (2023).
-- 80, "Structure–Property Relationships for the Electronic Applications of Bis-Adduct Isomers of Phenyl-C61 Butyric Acid Methyl Ester", Chemistry of Materials 36 (1), 425-438 (2023), [doi:10.1021/acs.chemmater.3c02353](https://doi.org/10.1021/acs.chemmater.3c02353).
-- 79, "Stable Mott Polaron State Limits the Charge Density in Lead Halide Perovskites", ACS Energy Letters 8 (1) , 420--428 (2023), [doi:10.1021/acsenergylett.2c01949](https://doi.org/10.1021/acsenergylett.2c01949).
-- 78, "Roadmap on Photovoltaic Absorber Materials for Sustainable Energy Conversion", arXiv (arXiv:2310.19430) (2023), [doi:10.48550/arXiv.2310.19430](https://doi.org/10.48550/arXiv.2310.19430).
-- 77, "Multiple Phonon Modes in Feynman Path-Integral Variational Polaron Mobility", Physical Review B 107 (11) , 115203 (2023), [doi:10.1103/PhysRevB.107.115203](https://doi.org/10.1103/PhysRevB.107.115203).
-- 76, "Controlling Swelling in Mixed Transport Polymers through Alkyl Side-Chain Physical Cross-Linking", Proceedings of the National Academy of Sciences 120 (35) , e2306272120 (2023), [doi:10.1073/pnas.2306272120](https://doi.org/10.1073/pnas.2306272120).
-- 75, "Confinement and Exciton Binding Energy Effects on Hot Carrier Cooling in Lead Halide Perovskite Nanomaterials", ACS Nano 17 (7) , 6638--6648 (2023), [doi:10.1021/acsnano.2c12373](https://doi.org/10.1021/acsnano.2c12373).
+- 77, "Structure–Property Relationships for the Electronic Applications of Bis-Adduct Isomers of Phenyl-C61 Butyric Acid Methyl Ester", Chemistry of Materials 36 (1), 425-438 (2023), [doi:10.1021/acs.chemmater.3c02353](https://doi.org/10.1021/acs.chemmater.3c02353).
+- 76, "Stable Mott Polaron State Limits the Charge Density in Lead Halide Perovskites", ACS Energy Letters 8 (1) , 420--428 (2023), [doi:10.1021/acsenergylett.2c01949](https://doi.org/10.1021/acsenergylett.2c01949).
+- 75, "Multiple Phonon Modes in Feynman Path-Integral Variational Polaron Mobility", Physical Review B 107 (11) , 115203 (2023), [doi:10.1103/PhysRevB.107.115203](https://doi.org/10.1103/PhysRevB.107.115203).
+- 74, "Controlling Swelling in Mixed Transport Polymers through Alkyl Side-Chain Physical Cross-Linking", Proceedings of the National Academy of Sciences 120 (35) , e2306272120 (2023), [doi:10.1073/pnas.2306272120](https://doi.org/10.1073/pnas.2306272120).
+- 73, "Confinement and Exciton Binding Energy Effects on Hot Carrier Cooling in Lead Halide Perovskite Nanomaterials", ACS Nano 17 (7) , 6638--6648 (2023), [doi:10.1021/acsnano.2c12373](https://doi.org/10.1021/acsnano.2c12373).
 
 ## 2022
 
-- 74, "The Role of Long‐Alkyl‐Group Spacers in Glycolated Copolymers for High‐Performance Organic Electrochemical Transistors", Advanced Materials , 2202574 (2022), [doi:10.1002/adma.202202574](https://onlinelibrary.wiley.com/doi/10.1002/adma.202202574).
-- 73, "The Effect of Glycol Side Chains on the Assembly and Microstructure of Conjugated Polymers", ACS Nano 16 (12) , 21303--21314 (2022), [doi:10.1021/acsnano.2c09464](https://doi.org/10.1021/acsnano.2c09464).
-- 72, "Predicting Polaron Mobility in Organic Semiconductors with the Feynman Variational Approach", arXiv (arXiv:2207.06846) (2022), [doi:10.48550/arXiv.2207.06846](https://doi.org/10.48550/arXiv.2207.06846).
-- 71, "Multiple phonon modes in Feynman path-integral variational polaron mobility", arXiv (2022) [link](http://arxiv.org/abs/2203.16472).
-- 70, "Impact of Side-Chain Hydrophilicity on Packing, Swelling, and Ion Interactions in Oxy-Bithiophene Semiconductors", Advanced Materials 34 (39) , 2204258 (2022), [doi:10.1002/adma.202204258](https://doi.org/10.1002/adma.202204258).
-- 69, "Impact of Side Chain Hydrophilicity on Packing, Swelling and Ion Interactions in Oxy-bithiophene Semiconductors", arXiv (2022) [link](http://arxiv.org/abs/2202.00337).
+- 72, "The Role of Long‐Alkyl‐Group Spacers in Glycolated Copolymers for High‐Performance Organic Electrochemical Transistors", Advanced Materials , 2202574 (2022), [doi:10.1002/adma.202202574](https://onlinelibrary.wiley.com/doi/10.1002/adma.202202574).
+- 71, "The Effect of Glycol Side Chains on the Assembly and Microstructure of Conjugated Polymers", ACS Nano 16 (12) , 21303--21314 (2022), [doi:10.1021/acsnano.2c09464](https://doi.org/10.1021/acsnano.2c09464).
+- 70, "Predicting Polaron Mobility in Organic Semiconductors with the Feynman Variational Approach", arXiv (arXiv:2207.06846) (2022), [doi:10.48550/arXiv.2207.06846](https://doi.org/10.48550/arXiv.2207.06846).
+- 69, "Impact of Side-Chain Hydrophilicity on Packing, Swelling, and Ion Interactions in Oxy-Bithiophene Semiconductors", Advanced Materials 34 (39) , 2204258 (2022), [doi:10.1002/adma.202204258](https://doi.org/10.1002/adma.202204258).
 - 68, "High Power Irradiance Dependence of Charge Species Dynamics in Hybrid Perovskites and Kinetic Evidence for Transient Vibrational Stark Effect in Formamidinium", Nanomaterials 12 (10) , 1616 (2022), [doi:10.3390/nano12101616](https://www.mdpi.com/2079-4991/12/10/1616).
 
 ## 2021
